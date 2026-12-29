@@ -1,5 +1,223 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Jonathan Landy</title><link href="https://jslandy.com/" rel="alternate"></link><link href="https://jslandy.com/feeds/all.atom.xml" rel="self"></link><id>https://jslandy.com/</id><updated>2026-11-15T00:00:00-08:00</updated><subtitle>jslandy's notes on math, data, etc.</subtitle><entry><title>Large Angle Period of the Pendulum</title><link href="https://jslandy.com/pendulum" rel="alternate"></link><published>2026-11-15T00:00:00-08:00</published><updated>2026-11-15T00:00:00-08:00</updated><author><name>Jonathan Landy</name></author><id>tag:jslandy.com,2026-11-15:/pendulum</id><summary type="html">&lt;p&gt;Introductory physics texts often derive the approximate formula &lt;span class="math"&gt;\(T = 2 \pi
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Jonathan Landy</title><link href="https://jslandy.com/" rel="alternate"></link><link href="https://jslandy.com/feeds/all.atom.xml" rel="self"></link><id>https://jslandy.com/</id><updated>2026-12-28T00:00:00-08:00</updated><subtitle>jslandy's notes on math, data, etc.</subtitle><entry><title>Is it better to walk or to run in the rain?</title><link href="https://jslandy.com/rain" rel="alternate"></link><published>2026-12-28T00:00:00-08:00</published><updated>2026-12-28T00:00:00-08:00</updated><author><name>Jonathan Landy</name></author><id>tag:jslandy.com,2026-12-28:/rain</id><summary type="html">&lt;p&gt;In &lt;a href="https://www.youtube.com/watch?v=mZTU6m-Gv8E"&gt;MythBusters episode
+4&lt;/a&gt;, they tested whether one gets more wet walking or running a distance &lt;span class="math"&gt;\(d\)&lt;/span&gt;
+in the rain.  Surprisingly, they found that runners get more wet!  However,
+they later revisited this and came to the opposite conclusion.  Here, we
+present a simple model that supports the intuitive result: it's better to run
+in the rain.&lt;/p&gt;
+&lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/rain.png" alt="Rain" style="width: 100%; height: auto;"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Figure 1&lt;/b&gt;:  (Lab …&lt;/p&gt;&lt;script type='text/javascript'&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width &lt; 768) ? "left" : align;
+        indent = (screen.width &lt; 768) ? "0em" : indent;
+        linebreak = (screen.width &lt; 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js','mathrsfs.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'TeX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+&lt;/script&gt;</summary><content type="html">&lt;p&gt;In &lt;a href="https://www.youtube.com/watch?v=mZTU6m-Gv8E"&gt;MythBusters episode
+4&lt;/a&gt;, they tested whether one gets more wet walking or running a distance &lt;span class="math"&gt;\(d\)&lt;/span&gt;
+in the rain.  Surprisingly, they found that runners get more wet!  However,
+they later revisited this and came to the opposite conclusion.  Here, we
+present a simple model that supports the intuitive result: it's better to run
+in the rain.&lt;/p&gt;
+&lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/rain.png" alt="Rain" style="width: 100%; height: auto;"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Figure 1&lt;/b&gt;:  (Lab Frame) A spherical "car" moves at velocity
+&lt;span class="math"&gt;\(\vec{v}_{car}\)&lt;/span&gt; to the right while rain falls down on it at velocity
+&lt;span class="math"&gt;\(\vec{v}_{rain}\)&lt;/span&gt;. (Car Frame) In this frame, the car does not move but the rain
+comes down at angle &lt;span class="math"&gt;\(\theta\)&lt;/span&gt;.&lt;/p&gt;
+&lt;h2&gt;Model&lt;/h2&gt;
+&lt;p&gt;Our model is illustrated in Fig. 1 above.  At left, we show a car that moves at
+constant velocity &lt;span class="math"&gt;\(\vec{v}_{car}\)&lt;/span&gt; to the right, while rain falls straight down
+at constant speed &lt;span class="math"&gt;\(v_{rain}\)&lt;/span&gt; from above.  To calculate the net rain that
+hits the car, it's easiest to work within the moving frame of the car, as shown
+in the right panel of the figure.  In this frame, the car does not move but the
+rain falls at angle &lt;span class="math"&gt;\(\theta\)&lt;/span&gt;.  The total rain that falls on the car is then
+simply&lt;/p&gt;
+&lt;div class="math"&gt;\begin{eqnarray}  \tag{1} \label{1}
+\text{total vol}=  \rho \cdot \frac{d}{v_{car}} \cdot \sqrt{v_{rain}^2 + v_{car}^2} \cdot A_{\theta}
+\end{eqnarray}&lt;/div&gt;
+&lt;p&gt;
+Here, &lt;span class="math"&gt;\(\rho\)&lt;/span&gt; is the rain's density, &lt;span class="math"&gt;\(\frac{d}{v_{car}}\)&lt;/span&gt; is the time spent in
+the rain, &lt;span class="math"&gt;\(\sqrt{v_{rain}^2 + v_{car}^2}\)&lt;/span&gt; is the speed of the rain in the
+car's frame, and &lt;span class="math"&gt;\(A_{\theta}\)&lt;/span&gt; is the "scattering cross section" of the car
+when the rain comes down at angle &lt;span class="math"&gt;\(\theta\)&lt;/span&gt;.  This last factor is the size of
+the target area that the rain "sees" as it comes down. E.g., when falling
+straight down, this is the same as the area of the car's shadow at noon on a
+sunny day.  The only difficulty in applying (\ref{1}) is calculating
+&lt;span class="math"&gt;\(A_{\theta}\)&lt;/span&gt; for differently shaped objects.  We work out a few examples below.&lt;/p&gt;
+&lt;h2&gt;Examples&lt;/h2&gt;
+&lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/cars.png" alt="Three car shapes" style="width: 70%; height: auto;"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Figure 2&lt;/b&gt;:  The three cars shapes that we consider below.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Spherical Car&lt;/b&gt; &lt;/p&gt;
+&lt;p&gt;The spherical case is easiest because here &lt;span class="math"&gt;\(A_{\theta} = \pi r^2\)&lt;/span&gt; for
+all &lt;span class="math"&gt;\(\theta\)&lt;/span&gt;. Plugging this into (\ref{1}), we obtain
+&lt;/p&gt;
+&lt;div class="math"&gt;\begin{eqnarray}\tag{2}
+\text{total vol (sphere)} = \rho \cdot d \cdot \pi r^2 \cdot  \sqrt{1 + (\frac{v_{rain}}{v_{car}})^2 }
+\end{eqnarray}&lt;/div&gt;
+&lt;p&gt;
+This is strictly decreasing with &lt;span class="math"&gt;\(v_{car}\)&lt;/span&gt;, so it's always better to go fast
+if you're a sphere.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Upright Box&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Now for the second shape in Fig. 2, the upright box.  In this case, a bit of
+trig shows that &lt;/p&gt;
+&lt;div class="math"&gt;\begin{eqnarray}
+A_{\theta} &amp;amp;=&amp;amp; A_{top} \cos(\theta) + A_{front} \sin(\theta) \\
+&amp;amp;=&amp;amp; A_{top} \frac{v_{rain}}{\sqrt{v_{rain}^2 + v_{car}^2}} + A_{front} \frac{v_{car}}{\sqrt{v_{rain}^2 + v_{car}^2}} \tag{3}.
+\end{eqnarray}&lt;/div&gt;
+&lt;p&gt;Plugging into (\ref{1}), we obtain&lt;/p&gt;
+&lt;div class="math"&gt;\begin{eqnarray}  \tag{4} 
+\text{total vol (upright box)}=  \rho \cdot d \cdot A_{front} + \rho \cdot d \cdot A_{top} \cdot  \frac{v_{rain}}{v_{car}}
+\end{eqnarray}&lt;/div&gt;
+&lt;p&gt;
+Again, this is strictly decreasing with &lt;span class="math"&gt;\(v_{car}\)&lt;/span&gt;, and it's better to run
+fast if you're an upright box.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Tilted Box&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Lastly, we consider the tilted box shown at right in Fig. 2.  In this case,
+the scattering cross section is similar to the prior example, but we replace
+&lt;span class="math"&gt;\(\theta\)&lt;/span&gt; there by &lt;span class="math"&gt;\(\Delta \theta \equiv \vert \theta -\phi \vert\)&lt;/span&gt;.  To minimize
+the cross section, the car should tilt to expose only the smaller of the two
+surface areas, &lt;span class="math"&gt;\(A_{top}\)&lt;/span&gt; and &lt;span class="math"&gt;\(A_{front}\)&lt;/span&gt;.  If we suppose this is &lt;span class="math"&gt;\(A_{top}\)&lt;/span&gt;, we
+get&lt;/p&gt;
+&lt;div class="math"&gt;\begin{eqnarray}\tag{5} \label{5}
+\text{total vol (tilted box)} = \rho \cdot d \cdot A_{top} \cdot  \sqrt{1 + (\frac{v_{rain}}{v_{car}})^2 },
+\end{eqnarray}&lt;/div&gt;
+&lt;p&gt;
+monotonically decreasing with &lt;span class="math"&gt;\(v_{car}\)&lt;/span&gt;.&lt;/p&gt;
+&lt;h2&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;The tilted box may represent a reasonable model for human joggers.  We see
+above that the optimal thing to do is to tilt into the run, so that the
+cross section exposed to the rain is as small as possible.  This is typically
+the top of the body.&lt;/p&gt;
+&lt;p&gt;Of course, it's possible to run with the opposite strategy, to run at the
+angle that exposes the largest possible cross section to the rain.  This would
+typically require a heavy lean as you run.  If you walk upright but run in this
+way, walking could be better.  Perhaps this explains the mixed results of the
+MythBusters. &lt;/p&gt;
+&lt;p&gt;Last comment:  Rain typically comes down at different speeds depending on the
+radius of the drop.  A light drizzle comes down at 1–5 mph, moderate rain at
+5–15 mph, and heavy rain at 15–21 mph.  A typical walker may go &lt;span class="math"&gt;\(3\)&lt;/span&gt; mph while a
+typical light jogger may move at &lt;span class="math"&gt;\(6\)&lt;/span&gt; mph.  These values set the scale of
+benefit that can be obtained by running.  Plugging into (\ref{5}), we get
+reductions of about &lt;span class="math"&gt;\(20\%\)&lt;/span&gt; for a drizzle, &lt;span class="math"&gt;\(40\%\)&lt;/span&gt; for a moderate rain,
+and &lt;span class="math"&gt;\(50\%\)&lt;/span&gt; for a heavy rain.&lt;/p&gt;
+&lt;h2&gt;Acknowledgements&lt;/h2&gt;
+&lt;p&gt;This post was written together with my father Steven Landy.&lt;/p&gt;
+&lt;script type="text/javascript"&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width &lt; 768) ? "left" : align;
+        indent = (screen.width &lt; 768) ? "0em" : indent;
+        linebreak = (screen.width &lt; 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js','mathrsfs.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'TeX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+&lt;/script&gt;</content><category term="articles"></category><category term="math/stats"></category></entry><entry><title>Large Angle Period of the Pendulum</title><link href="https://jslandy.com/pendulum" rel="alternate"></link><published>2026-11-15T00:00:00-08:00</published><updated>2026-11-15T00:00:00-08:00</updated><author><name>Jonathan Landy</name></author><id>tag:jslandy.com,2026-11-15:/pendulum</id><summary type="html">&lt;p&gt;Introductory physics texts often derive the approximate formula &lt;span class="math"&gt;\(T = 2 \pi
 \sqrt{\frac{L}{g}}\)&lt;/span&gt; for the period of a pendulum.  This approximation is
 accurate for small amplitudes, but at larger amplitudes the period grows. In
 fact, the period diverges logarithmically as the amplitude approaches
