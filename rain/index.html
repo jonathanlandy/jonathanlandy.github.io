@@ -56,13 +56,13 @@
  
 
 <meta name="author" content="Jonathan Landy" />
-<meta name="description" content="In MythBusters episode 4, they tested whether one gets more wet walking or running a distance \(d\) in the rain. Surprisingly, they found that runners get more wet! However, they later revisited this and came to the opposite conclusion. Here, we present a simple model that supports the intuitive result: it&#39;s better to run in the rain. Figure 1: (Lab …if (!document.getElementById(&#39;mathjaxscript_pelican_#%@#$@#&#39;)) { var align = &#34;center&#34;, indent = &#34;0em&#34;, linebreak = &#34;false&#34;; if (false) { align = (screen.width" />
+<meta name="description" content="In MythBusters episode 4, they tested whether one gets more wet walking or running a distance \(d\) in the rain. Surprisingly, they found that runners get more wet! However, they later revisited this and came to the opposite conclusion. Here, we present a simple model that supports the intuitive second result and may explain what went wrong in their first …if (!document.getElementById(&#39;mathjaxscript_pelican_#%@#$@#&#39;)) { var align = &#34;center&#34;, indent = &#34;0em&#34;, linebreak = &#34;false&#34;; if (false) { align = (screen.width" />
 <meta name="keywords" content="math/stats">
 
 
   <meta property="og:site_name" content="Jonathan Landy"/>
   <meta property="og:title" content="Is it better to walk or to run in the rain?"/>
-  <meta property="og:description" content="In MythBusters episode 4, they tested whether one gets more wet walking or running a distance \(d\) in the rain. Surprisingly, they found that runners get more wet! However, they later revisited this and came to the opposite conclusion. Here, we present a simple model that supports the intuitive result: it&#39;s better to run in the rain. Figure 1: (Lab …if (!document.getElementById(&#39;mathjaxscript_pelican_#%@#$@#&#39;)) { var align = &#34;center&#34;, indent = &#34;0em&#34;, linebreak = &#34;false&#34;; if (false) { align = (screen.width"/>
+  <meta property="og:description" content="In MythBusters episode 4, they tested whether one gets more wet walking or running a distance \(d\) in the rain. Surprisingly, they found that runners get more wet! However, they later revisited this and came to the opposite conclusion. Here, we present a simple model that supports the intuitive second result and may explain what went wrong in their first …if (!document.getElementById(&#39;mathjaxscript_pelican_#%@#$@#&#39;)) { var align = &#34;center&#34;, indent = &#34;0em&#34;, linebreak = &#34;false&#34;; if (false) { align = (screen.width"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:url" content="https://jslandy.com/rain"/>
   <meta property="og:type" content="article"/>
@@ -129,8 +129,9 @@
 4</a>, they tested whether one gets more wet walking or running a distance <span class="math">\(d\)</span>
 in the rain.  Surprisingly, they found that runners get more wet!  However,
 they later revisited this and came to the opposite conclusion.  Here, we
-present a simple model that supports the intuitive result: it's better to run
-in the rain.</p>
+present a simple model that supports the intuitive second result and may
+explain what went wrong in their first, erroneous measurement.  It's better
+to run in the rain!</p>
 <p align="center"><img src="https://jslandy.com/images/rain.png" alt="Rain" style="width: 100%; height: auto;"></p>
 <p><b>Figure 1</b>:  (Lab Frame) A spherical "car" moves at velocity
 <span class="math">\(\vec{v}_{car}\)</span> to the right while rain falls down on it at velocity
@@ -158,7 +159,7 @@ sunny day.  The only difficulty in applying (\ref{1}) is calculating
 <span class="math">\(A_{\theta}\)</span> for differently shaped objects.  We work out a few examples below.</p>
 <h2>Examples</h2>
 <p align="center"><img src="https://jslandy.com/images/cars.png" alt="Three car shapes" style="width: 70%; height: auto;"></p>
-<p><b>Figure 2</b>:  The three cars shapes that we consider below.</p>
+<p><b>Figure 2</b>:  The three car shapes that we consider below.</p>
 <p><b>Spherical Car</b> </p>
 <p>The spherical case is easiest because here <span class="math">\(A_{\theta} = \pi r^2\)</span> for
 all <span class="math">\(\theta\)</span>. Plugging this into (\ref{1}), we obtain
@@ -207,7 +208,7 @@ way, walking could be better.</p>
 <p>Returning to the mixed results of MythBusters: Watching the video linked at the
 top of this post, we note that their wetted uniforms did not cover their heads.
 In our model, this is analogous to covering much of the key <span class="math">\(A_{top}\)</span> surface
-area.  When running, more of <span class="math">\(A_{side}\)</span> is exposed.  We posit that this
+area.  When running, more of <span class="math">\(A_{front}\)</span> is exposed.  We posit that this
 explains their spurious result.</p>
 <p>Last comment:  Rain typically comes down at different speeds depending on the
 radius of the drop.  A light drizzle comes down at 1–5 mph, moderate rain at

@@ -3,10 +3,8 @@
 4&lt;/a&gt;, they tested whether one gets more wet walking or running a distance &lt;span class="math"&gt;\(d\)&lt;/span&gt;
 in the rain.  Surprisingly, they found that runners get more wet!  However,
 they later revisited this and came to the opposite conclusion.  Here, we
-present a simple model that supports the intuitive result: it's better to run
-in the rain.&lt;/p&gt;
-&lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/rain.png" alt="Rain" style="width: 100%; height: auto;"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Figure 1&lt;/b&gt;:  (Lab …&lt;/p&gt;&lt;script type='text/javascript'&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+present a simple model that supports the intuitive second result and may
+explain what went wrong in their first …&lt;/p&gt;&lt;script type='text/javascript'&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
     var align = "center",
         indent = "0em",
         linebreak = "false";
@@ -71,8 +69,9 @@ in the rain.&lt;/p&gt;
 4&lt;/a&gt;, they tested whether one gets more wet walking or running a distance &lt;span class="math"&gt;\(d\)&lt;/span&gt;
 in the rain.  Surprisingly, they found that runners get more wet!  However,
 they later revisited this and came to the opposite conclusion.  Here, we
-present a simple model that supports the intuitive result: it's better to run
-in the rain.&lt;/p&gt;
+present a simple model that supports the intuitive second result and may
+explain what went wrong in their first, erroneous measurement.  It's better
+to run in the rain!&lt;/p&gt;
 &lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/rain.png" alt="Rain" style="width: 100%; height: auto;"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Figure 1&lt;/b&gt;:  (Lab Frame) A spherical "car" moves at velocity
 &lt;span class="math"&gt;\(\vec{v}_{car}\)&lt;/span&gt; to the right while rain falls down on it at velocity
@@ -100,7 +99,7 @@ sunny day.  The only difficulty in applying (\ref{1}) is calculating
 &lt;span class="math"&gt;\(A_{\theta}\)&lt;/span&gt; for differently shaped objects.  We work out a few examples below.&lt;/p&gt;
 &lt;h2&gt;Examples&lt;/h2&gt;
 &lt;p align="center"&gt;&lt;img src="https://jslandy.com/images/cars.png" alt="Three car shapes" style="width: 70%; height: auto;"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Figure 2&lt;/b&gt;:  The three cars shapes that we consider below.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Figure 2&lt;/b&gt;:  The three car shapes that we consider below.&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;Spherical Car&lt;/b&gt; &lt;/p&gt;
 &lt;p&gt;The spherical case is easiest because here &lt;span class="math"&gt;\(A_{\theta} = \pi r^2\)&lt;/span&gt; for
 all &lt;span class="math"&gt;\(\theta\)&lt;/span&gt;. Plugging this into (\ref{1}), we obtain
@@ -149,7 +148,7 @@ way, walking could be better.&lt;/p&gt;
 &lt;p&gt;Returning to the mixed results of MythBusters: Watching the video linked at the
 top of this post, we note that their wetted uniforms did not cover their heads.
 In our model, this is analogous to covering much of the key &lt;span class="math"&gt;\(A_{top}\)&lt;/span&gt; surface
-area.  When running, more of &lt;span class="math"&gt;\(A_{side}\)&lt;/span&gt; is exposed.  We posit that this
+area.  When running, more of &lt;span class="math"&gt;\(A_{front}\)&lt;/span&gt; is exposed.  We posit that this
 explains their spurious result.&lt;/p&gt;
 &lt;p&gt;Last comment:  Rain typically comes down at different speeds depending on the
 radius of the drop.  A light drizzle comes down at 1–5 mph, moderate rain at
