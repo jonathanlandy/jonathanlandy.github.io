@@ -145,8 +145,12 @@ the top of the body.&lt;/p&gt;
 &lt;p&gt;Of course, it's possible to run with the opposite strategy, to run at the
 angle that exposes the largest possible cross section to the rain.  This would
 typically require a heavy lean as you run.  If you walk upright but run in this
-way, walking could be better.  Perhaps this explains the mixed results of the
-MythBusters. &lt;/p&gt;
+way, walking could be better.&lt;/p&gt;
+&lt;p&gt;Returning to the mixed results of MythBusters: Watching the video linked at the
+top of this post, we note that their wetted uniforms did not cover their heads.
+In our model, this is analogous to covering much of the key &lt;span class="math"&gt;\(A_{top}\)&lt;/span&gt; surface
+area.  When running, more of &lt;span class="math"&gt;\(A_{side}\)&lt;/span&gt; is exposed.  We posit that this
+explains their spurious result.&lt;/p&gt;
 &lt;p&gt;Last comment:  Rain typically comes down at different speeds depending on the
 radius of the drop.  A light drizzle comes down at 1–5 mph, moderate rain at
 5–15 mph, and heavy rain at 15–21 mph.  A typical walker may go &lt;span class="math"&gt;\(3\)&lt;/span&gt; mph while a
